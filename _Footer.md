@@ -1,1 +1,1 @@
-[Home](Home) - [User Guide](User-Guide) - [Developer Guide](Developer-Guide)
+[Home](Home) - [User Guide](User-Guide) - [Developer Guide](Developer-Guide) - [Terasology Website](terasology.org) - Copyright © 2016 MovingBlocks
