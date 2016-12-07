@@ -8,7 +8,7 @@ There are three main sections of the wiki:
    <table>
    <tr>
    <td>
-        ![An image of a user-friendly guide](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/UserGuideIcon.svg)
+        ![An image of a user guide](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/UserGuideIcon.svg)
         The [User Guide](User-Guide)
    </td>
    <td>
