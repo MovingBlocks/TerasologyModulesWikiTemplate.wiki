@@ -1,3 +1,3 @@
-## [Home](Home) > [Common Issues](Common Issues)
+## [Home](Home) > [Common Issues](Common-Issues)
 
 Any issues that repeatedly come up for you module can go here as a reference of things you are most likely to encounter.
