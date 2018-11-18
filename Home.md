@@ -8,16 +8,24 @@ There are three main sections of the wiki:
    <table>
    <tr>
    <td>
-        ![An image of a user guide](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/UserGuideIcon.png)
-        The [User Guide](User-Guide)
+        <img alt="An image of a user guide" src="https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/UserGuideIcon.png" />
    </td>
    <td>
-   ![An image of a developer's guide](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/DeveloperGuideIcon.png)
-   The [Developer Guide](Developer-Guide)
+   <img alt="An image of a developer's guide" src="https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/DeveloperGuideIcon.png" />
    </td>
    <td>
-   ![An image of an Q&A page](https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/CommonIssuesIcon.png)
-   [Common Issues](Common-Issues)
+   <img alt="An image of an Q&A page" src="https://raw.githubusercontent.com/wiki/BenjaminAmos/TerasologyModulesWikiTemplate/Images/CommonIssuesIcon.png" />
    </td>
+   </tr>
+   <tr>
+      <td>
+         The <a href="User-Guide">User Guide</a>
+      </td>
+      <td>
+         The <a href="Developer-Guide">Developer Guide</a>
+      </td>
+      <td>
+         <a href="Common-Issues">Common Issues</a>
+      </td>
    </tr>
    </table>
